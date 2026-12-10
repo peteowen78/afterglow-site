@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_updates/
+
+Sitemap: https://theafterglowproject.co.uk/sitemap.xml
